@@ -1,2 +1,2 @@
-# StreamLit
+# StreamLit.
 Stremlit-DecisionTree
